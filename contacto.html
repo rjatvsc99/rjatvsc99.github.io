@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Contacto</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="bg-dark text-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom shadow sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="imagenes/logo.jfif" alt="Logo" width="45" height="45" class="d-inline-block align-text-top me-2 rounded-circle border border-info">
+            <span class="fw-bold text-info fs-3">TechNova</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="quienes-somos.html">Quiénes Somos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="galeria.html">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="blog.html">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3 active" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-7">
+            <h2 class="display-5 fw-bold text-info mb-4">Hablemos de tu próximo gran paso</h2>
+            <p class="mb-5">Ya sea una consulta técnica o una idea revolucionaria, estamos listos para escucharte.</p>
+            
+            <form class="row g-3 bg-black p-4 rounded-4 shadow">
+                <div class="col-md-6">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control bg-dark text-light border-secondary">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Empresa</label>
+                    <input type="text" class="form-control bg-dark text-light border-secondary">
+                </div>
+                <div class="col-md-12">
+                    <label class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control bg-dark text-light border-secondary">
+                </div>
+                <div class="col-md-12">
+                    <label class="form-label">¿En qué podemos ayudarte?</label>
+                    <select class="form-select bg-dark text-light border-secondary">
+                        <option selected>Selecciona una opción</option>
+                        <option>Desarrollo Web</option>
+                        <option>Aplicaciones Móviles</option>
+                        <option>Ciberseguridad</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control bg-dark text-light border-secondary" rows="5"></textarea>
+                </div>
+                <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-info px-5 fw-bold">Enviar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="bg-secondary p-4 rounded-4 mb-4">
+                <h4 class="text-warning">Atención al Cliente</h4>
+                <p class="mb-1"><strong>Lunes a Viernes:</strong> 09:00 - 18:00</p>
+                <p><strong>Sábados:</strong> 10:00 - 14:00</p>
+                <hr>
+                <p>📞 <strong>Soporte Técnico:</strong> 0800-TECH-NOVA</p>
+                <p>📧 <strong>Ventas:</strong> sales@technova.com</p>
+            </div>
+
+            <h4 class="text-info mt-4">Preguntas Frecuentes</h4>
+            <div class="accordion accordion-flush mt-3" id="faq">
+                <div class="accordion-item bg-transparent text-light border-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-light shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                            ¿Cuánto tiempo tarda un desarrollo web?
+                        </button>
+                    </h2>
+                    <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body small text-secondary">
+                            Depende de la complejidad, pero un sitio estándar suele tardar entre 4 a 6 semanas.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item bg-transparent text-light border-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-light shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                            ¿Ofrecen garantía de mantenimiento?
+                        </button>
+                    </h2>
+                    <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body small text-secondary">
+                            Sí, todos nuestros planes incluyen 3 meses de soporte técnico gratuito post-lanzamiento.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-black text-center py-4 border-top border-secondary">
+    <p class="mb-0">© 2026 TechNova - Todos los derechos reservados</p>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
